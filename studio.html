@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>사이에 스튜디오</title>
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="youtube/insight.css">
+</head>
+<body>
+  <header class="st-top">
+    <b class="st-logo">사이에 스튜디오</b>
+    <nav class="st-tabs" role="tablist">
+      <button role="tab" data-tab="youtube" aria-selected="true">YouTube</button>
+    </nav>
+  </header>
+
+  <section class="st-panel" data-panel="youtube">
+    <nav class="st-subtabs" role="tablist">
+      <button role="tab" data-sub="insight" aria-selected="true">인사이트</button>
+    </nav>
+    <div data-subpanel="insight" id="yt-insight"></div>
+  </section>
+
+  <script type="module" src="studio.js"></script>
+</body>
+</html>

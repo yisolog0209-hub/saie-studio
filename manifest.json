@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "사이에 스튜디오",
+  "version": "0.2.0",
+  "description": "사이에 스튜디오 — YouTube 인사이트(타율·구간 순위·배수·주간 증가)",
+  "permissions": ["storage", "unlimitedStorage", "alarms"],
+  "host_permissions": ["https://www.googleapis.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "사이에 스튜디오 열기" }
+}
